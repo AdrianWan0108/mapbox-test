@@ -1,0 +1,9 @@
+.map-wrapper {
+  width: 100%;
+  height: 100vh; /* full viewport height for now */
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
